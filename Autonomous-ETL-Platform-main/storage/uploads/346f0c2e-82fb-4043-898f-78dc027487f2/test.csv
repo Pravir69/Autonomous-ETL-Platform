@@ -1,0 +1,5 @@
+id,email,amount
+1,user1@test.com,100
+2,invalid_email,200
+1,user1@test.com,100
+3,,300

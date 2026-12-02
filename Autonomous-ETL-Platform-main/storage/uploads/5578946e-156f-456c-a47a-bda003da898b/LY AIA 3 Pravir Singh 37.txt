@@ -1,0 +1,41 @@
+
+import spacy
+
+nlp = spacy.load("en_core_web_sm")
+
+sentence = input("enter sensense :")
+
+doc = nlp(sentence)
+def NOUN M:
+if token.pos_ == NOUN:
+        print("found")
+
+print("\nMORPHOLOGICAL ANALYSIS AND POS TAGGING\n")
+
+for token in doc:
+    print("Token:", token.text)
+    print("Lemma (Root Word):", token.lemma_)
+    print("Part of Speech:", token.pos_)
+
+    if token.pos_ == NOUN:
+        print("found")
+
+    print("Detailed POS:", token.tag_)
+    print("Morphological Features:", token.morph)
+    print("Dependency:", token.dep_)
+    print("Head Word:", token.head.text)
+    print("Is Alphabet:", token.is_alpha)
+    print("Is Stop Word:", token.is_stop)
+    print("Is Punctuation:", token.is_punct)
+    
+
+print("\nALL TOKENS:")
+for token in doc:
+    print(token.text)
+
+
+print("\nGRAMMATICAL STRUCTURE:\n")
+
+for token in doc:
+    print(token.text, "->", token.pos_, "->", token.dep_,
+          "-> Head:", token.head.text)
